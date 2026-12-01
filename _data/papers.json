@@ -1,4 +1,13 @@
 {
+    "2027": [
+        {
+            "idx": "C26",
+            "title": "VulAgentRL: Detecting Interprocedural Vulnerabilities via Agentic Reinforcement Learning over Code Property Graphs",
+            "authors": "Yikun Li, Ting Zhang, <b>Jiakun Liu</b>*, Jinfeng Jiang, Yieh Yuheng, Yixin Yang, Leow Wen Bin, Yin Yide, Yintong Huo, Eng Lieh Ouh, Lwin Khin Shar, David Lo",
+            "venue": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027) (CCF-A)",
+            "status": "Accepted as a Full Paper."
+        }
+    ],
     "2026": [
         {
             "idx": "J14",
